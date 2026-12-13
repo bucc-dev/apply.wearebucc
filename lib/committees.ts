@@ -197,4 +197,24 @@ export const committees: Committee[] = [
     experienceDescription:
       "High intellect, questionable judgment, zero interest in doing things the normal way. Meetings on the grass, ideas that make people ask \"wait, are we allowed to do that?\"  we actively flirt with the line, but we don't cross it, and we do the most ambitious work on this campus while having the most fun in it.",
   },
+  {
+    slug: "crunch-team",
+    name: "Crunch Team",
+    description: "Telling the stories, ideas, and voices of BUCC through the club's official publication.",
+    intro:
+      "BUCC Crunch is the official publication of the Babcock University Computer Club, and the Crunch Team are the writers behind it.",
+    about:
+      "BUCC Crunch is the official publication of the Babcock University Computer Club. We're looking for creative and dedicated students from the School of Computing who love writing, storytelling, and sharing ideas. Whether you've written before or are just starting out, there's a place for you on the team.",
+    responsibilities: [
+      "Writing articles, features, and opinion pieces for BUCC Crunch.",
+      "Researching tech trends, campus news, and stories from the BUCC community.",
+      "Interviewing students, alumni, and guests for stories and spotlights.",
+      "Pitching new ideas and topics for upcoming issues.",
+      "Working with editors to review, refine, and publish pieces on time.",
+    ],
+    experienceTitle: "Tell BUCC's Story",
+    experienceDescription:
+      "Your words become part of how BUCC is remembered. You'll grow as a writer, get feedback on your work, and see your name on pieces the whole community reads.",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSfIgDwaP3G5MQIifrKpTTOCSuc_hVBzpV4W_xWk-KTzeiQo6Q/viewform",
+  },
 ];
